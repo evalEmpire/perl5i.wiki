@@ -1,0 +1,1 @@
+Welcome to the perl5i wiki!
