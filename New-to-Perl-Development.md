@@ -10,7 +10,7 @@ If you've never patched a Perl module before, this is a guide to help you get yo
 
 This isn't strictly necessary, but it will help you in the long and probably even short run.
 
-* We recommend you install your own copy of Perl in your user directory with [perlbrew](http://search.cpan.org/perldoc?perlbrew).  This will isolate you from your system's Perl so it doesn't get messed up.  It guarantees you have an up to date copy. Finally, you can install whatever you want without admin access.
+* We *highly* recommend you install your own copy of Perl in your user directory with [perlbrew](http://search.cpan.org/perldoc?perlbrew).  Different operating systems have different versions of Perl and break it in different ways.  perlbrew will guarantee you have a consistent, up-to-date install of Perl.  It will save you and your mentor a lot of time.  Once you have perlbrew installed, run `perlbrew init` and follow its instructions.  Then `nice perlbrew install perl-5.14.2` will compile and install (in your user directory, it won't interfere with your operating system's perl) a fresh copy of Perl.  `nice` makes sure it doesn't slow down your machine while it's doing so.  It might take 10-30 minutes depending on your hardware.  Make a sandwich.
 
 * We recommend you install [cpanminus](http://search.cpan.org/perldoc?cpanminus) which is one of the simplest and friendliest [CPAN](http://www.cpan.org) clients for installing Perl modules.  [perlbrew can do it for you](http://search.cpan.org/perldoc?perlbrew#COMMAND:_INSTALL-CPANM) or you can follow cpanminus' normal installation instructions.
 
