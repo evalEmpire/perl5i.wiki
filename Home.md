@@ -1,4 +1,4 @@
-# Perl 5 [IMPROVED](http://schwern.github.com/perl5i/)
+# Perl 5 IMPROVED
 
 ## Want to help?
 
