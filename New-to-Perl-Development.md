@@ -1,3 +1,5 @@
+If you've never patched a Perl module before, this is a guide to help you get your Perl development environment setup and learn how to work with a Perl module out of its repository.
+
 ## Setting up your Perl development environment
 
 This isn't strictly necessary, but it will help you in the long and probably even short run.
