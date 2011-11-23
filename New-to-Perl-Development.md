@@ -28,12 +28,12 @@ To install a Perl module you need to first install any modules it depends on.  S
 
 * Then run `perl Build.PL` which configures the module for installation.  It should complain about a lot of missing modules.  There's a lot of ways to resolve this, but we'll show you how to do it with cpanminus.
 
-* `cpanm --installdeps .` will install all the dependencies for the Perl module whose source tree you're sitting in.
+* `cpanm --installdeps .` will install all the dependencies for the Perl module whose source tree you're sitting in.  Alternatively you can run `perl Build installdeps`.
 
 * Run `perl Build.PL` again and it should be happy.
 
-* Run `perl ./Build` to build the module.
+* Run `perl Build` to build the module.
 
-* Run `perl ./Build test` to run the module's tests.
+* Run `perl Build test` to run the module's tests.
 
 * It all worked?  Great!  You're ready to develop.  If it didn't work, find someone to help.
