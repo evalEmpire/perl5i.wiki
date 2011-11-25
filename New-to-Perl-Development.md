@@ -37,3 +37,18 @@ To install a Perl module you need to first install any modules it depends on.  S
 * Run `perl Build test` to run the module's tests.
 
 * It all worked?  Great!  You're ready to develop.  If it didn't work, find someone to help.
+
+
+## Running the tests
+
+While you're developing, you're going to want to run individual tests.  Perl tests are just like any other Perl program *with one key difference*.  You have to make sure the test program loads the version of the module sitting in your source directory and *not* one which you may have installed.
+
+There's three ways to do this.
+
+* `perl Build test` will do it for you, but it runs the whole test suite which often isn't what you want while developing.
+
+* `prove -l t/foo.t` will run a single test.  The `-l` flag tells it to use the Perl modules in `lib/` first.  You can also pass it the `-v` flag to see the exact output of the test rather than the summary provided by prove.
+
+* `perl -Ilib t/foo.t` will run a single test, raw.  This is the most flexible way of running the tests while developing, but it does not provide the nice summary like prove.  `-Ilib` tells `perl` to look in `lib/` first for modules.  If you're comfortable with a debugger, you can add `-d` to debug the test and your changes.
+
+For most Perl modules it is *not* necessary to rebuild the project between changes.  For certain things in perl5i it is, mostly if you change things in `bin`.
