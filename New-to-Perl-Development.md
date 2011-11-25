@@ -17,7 +17,7 @@ This isn't strictly necessary, but it will help you in the long and probably eve
 
 ## Getting the code
 
-For a module on Github, you'll have to `clone` the git repository to get a copy of the code.  Please see [help.github.com](http://help.github.com) for more information.
+For a module on Github, you'll have to `clone` the git repository to get a copy of the code.  Please see [help.github.com](http://help.github.com) for more information.  We also recommend the free [Pro Git](http://progit.org/book/) book written by one of the Github folks.
 
 
 ## Satisfying the dependencies
