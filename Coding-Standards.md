@@ -3,6 +3,7 @@
 * Non-policy changes, typos, wording, formatting and such, can be done by anyone.
 * Policy changes should be [submitted as an issue](https://github.com/schwern/perl5i/issues/new).
 * Changes to [.perlcritic](https://github.com/schwern/perl5i/blob/master/.perlcriticrc) and [.perltidy](https://github.com/schwern/perl5i/blob/master/.perltidyrc) can be done as pull requests.
+* Not sure what to do or what something means?  [Ask](https://github.com/schwern/perl5i/issues/new).
 
 ## Checking and Correcting Style
 
