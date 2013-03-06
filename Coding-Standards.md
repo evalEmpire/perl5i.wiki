@@ -13,7 +13,7 @@
 
 # Testing
 
-* [t/00_TEST_TEMPLATE.t](https://github.com/schwern/perl5i/blob/master/t/00_TEST_TEMPLATE.t) is a template for writing tests.  Copy it to make new tests.
+* [t/00_TEST_TEMPLATE.t](https://github.com/schwern/perl5i/blob/master/t/00_TEST_TEMPLATE.t) is a template for writing tests.  Copy it to make new test files.
 * Tests should use Test::Most.
 * Tests should use perl5i::latest, not perl5i::2.  This will make creating a new major version easier.
 * Tests should have a #! line.
