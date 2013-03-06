@@ -7,3 +7,8 @@
 * Our [preferred way of doing things](https://github.com/schwern/perl5i/wiki/Preferred-Workflow).  Not mandatory, just makes things go smoother.
 * Our [recommended way of using git](https://github.com/schwern/perl5i/wiki/Recommended-Git-Workflow).
 * Our [coding standards](https://github.com/schwern/perl5i/wiki/Coding-Standards).
+
+## Need help?
+
+* Ask by [raising an issue](https://github.com/schwern/perl5i/issues/new). Don't worry if its a "bug" or not, or if its "important" or not.
+* Ask [@perl5i on Twitter](https://twitter.com/perl5i).
