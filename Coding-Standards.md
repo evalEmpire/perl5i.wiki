@@ -4,7 +4,7 @@
 * Policy changes should be [submitted as an issue](https://github.com/schwern/perl5i/issues/new).
 * Changes to [.perlcritic](https://github.com/schwern/perl5i/blob/master/.perlcriticrc) and [.perltidy](https://github.com/schwern/perl5i/blob/master/.perltidyrc) can be done as pull requests.
 
-# Checking and Correcting Style
+## Checking and Correcting Style
 
 * Anyone can correct the code to better match style.
 * Syntax style is codified in [.perltidy](https://github.com/schwern/perl5i/blob/master/.perltidyrc).
@@ -21,3 +21,9 @@
 * Tests which require complicated set up should go in their own test file.
 * Sets of related test files should go into a sub-directory.
 * perl5i specific testing libraries should go into [t/lib](https://github.com/schwern/perl5i/blob/master/t/lib)
+
+# Coding
+
+* Error is indicated not by returning false, but by throwing an exception.
+* The documentation does not have a version number, for example [lib/perl5i.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i.pm) and [lib/perl5i/Meta.pod](https://github.com/schwern/perl5i/blob/master/lib/perl5i/Meta.pod).
+* The code has a major version, for example [lib/perl5i/2.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i/2.pm) and [lib/perl5i/2/HASH.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i/2/HASH.pm).
