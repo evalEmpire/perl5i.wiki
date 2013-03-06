@@ -6,4 +6,4 @@
 * Want to make a small fix?  [Browse to the file](https://github.com/schwern/perl5i) and use the edit button. No git knowledge required!
 * Our [preferred way of doing things](https://github.com/schwern/perl5i/wiki/Preferred-Workflow).  Not mandatory, just makes things go smoother.
 * Our [recommended way of using git](https://github.com/schwern/perl5i/wiki/Recommended-Git-Workflow).
-* Our [coding standards](Coding-Standards).
+* Our [coding standards](Coding Standards).
