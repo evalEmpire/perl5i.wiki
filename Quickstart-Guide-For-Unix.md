@@ -4,6 +4,20 @@ Basically, if its not Windows, its Unix.
 
 The tool we rely on to install Perl in your home directory and configure everything is [perlbrew](http://perlbrew.pl/).  Everything that happens here is happening in your home directory.
 
+# tl;dr version
+
+Run these commands to install perlbrew, cpanm and perl5i.
+
+    curl -kL http://install.perlbrew.pl | bash
+    echo 'source ~/perl5/perlbrew/etc/bashrc' >> ~/.bash_profile
+    perlbrew install perl-5.16.3
+    perlbrew switch perl-5.16.3
+    perlbrew install-cpanm
+    cpanm perl5i
+    perl -e 'use perl5i::2; say "Hello perl5i!"'
+
+# The same thing, but explained
+
 ## Install perlbrew
 
 Follow the directions on the [perlbrew home page](http://perlbrew.pl/).  For most folks this should be:
