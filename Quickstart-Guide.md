@@ -11,5 +11,5 @@ Fortunately, there are tools to make this a short process.
 
 The tools and process are different for Windows and Unix.
 
-* If you're on Windows, [turn to page 7](https://github.com/schwern/perl5i/wiki/Quickstart-Guide-For-Unix)
-* If you're on Unix (Mac OS X, Linux, Ubuntu... if it's not Windows, it's Unix), [turn to page 5](https://github.com/schwern/perl5i/wiki/Quickstart-Guide-For-Windows)
+* If you're on Windows, [turn to page 7](https://github.com/schwern/perl5i/wiki/Quickstart-Guide-For-Windows)
+* If you're on Unix (Mac OS X, Linux, Ubuntu... if it's not Windows, it's Unix), [turn to page 5](https://github.com/schwern/perl5i/wiki/Quickstart-Guide-For-Unix)
