@@ -25,6 +25,10 @@ Follow the directions on the [perlbrew home page](http://perlbrew.pl/).  For mos
 
     curl -kL http://install.perlbrew.pl | bash
 
+Then make sure its available for use.
+
+    source ~/perl5/perlbrew/etc/bashrc
+
 ## Initialize perlbrew
 
 Run `perlbrew init`.  This will initialize perlbrew and create `~/perl5/perlbrew/`.
