@@ -32,9 +32,19 @@ If not, [ask for them](https://github.com/schwern/perl5i/issues/new) and we'll g
 
 ### `git pull origin master` to make sure you're up to date.
 
-### Increment the `$VERSION` number 
+### Increment the version
 
-Schwern will add the details of how $VERSION is incremented...
+Run `perl admin/change_version X.Y.Z` to change the version.
+
+perl5i follows [Semantic Versioning 2.0](http://semver.org/) (minus section 10 and 11 because Perl does alpha versions its own way).
+
+You are probably not incrementing `X`, it is for backwards incompatible changes.
+
+If there is a new feature this release, increment `Y` and `Z` is set to 0.
+
+If there are *only* bug fixes this release, only increment `Z`.
+
+For example, a release with new features and bug fixes would go from `2.11.3` to `2.12.0`.  One which has only bug fixes would go from `2.11.3` to `2.11.4`.
 
 ### Update the Changes file
 
