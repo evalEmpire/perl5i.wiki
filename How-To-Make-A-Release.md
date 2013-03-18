@@ -97,6 +97,10 @@ Congratulations!  You've made all the necessary changes.  Review them with `git 
 
 ### Run `./Build disttest` and ensure it passes.
 
+In certain circumstances, you may need to install some packages to get this to run properly. If you see the following error, you should install `Software::License`:
+
+`The 'license_creation' feature is not available.  Please install missing feature dependencies and try again.`
+
 ### Run `./Build dist` to build the tarball.
 
 ### STOP and THINK
