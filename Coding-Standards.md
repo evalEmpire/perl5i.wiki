@@ -28,3 +28,4 @@
 * Error is indicated not by returning false, but by throwing an exception.
 * The documentation does not have a version number, for example [lib/perl5i.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i.pm) and [lib/perl5i/Meta.pod](https://github.com/schwern/perl5i/blob/master/lib/perl5i/Meta.pod).
 * The code has a major version, for example [lib/perl5i/2.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i/2.pm) and [lib/perl5i/2/HASH.pm](https://github.com/schwern/perl5i/blob/master/lib/perl5i/2/HASH.pm).
+* If a method takes options they should be supplied by a hashref.
