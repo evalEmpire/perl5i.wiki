@@ -29,6 +29,7 @@
 * The code has a major version, for example [lib/perl5i/2.pm](blob/master/lib/perl5i/2.pm) and [lib/perl5i/2/HASH.pm](blob/master/lib/perl5i/2/HASH.pm).
 * If it applies to all things (blessed objects and regular data) it goes into [perl5i::2::Meta::Instance](blob/master/lib/perl5i/2/Meta/Instance.pm).
 * If it applies to all data (ie. lists, scalars, hashes, etc...) it goes into [perl5i::2::UNIVERSAL](blob/master/lib/perl5i/2/UNIVERSAL.pm).
+* To reduce our load time, require modules inside the methods which need them.
 
 # Interfaces
 
