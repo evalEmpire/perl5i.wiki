@@ -6,7 +6,7 @@ Installing Perl modules can be a pain.  Need help getting perl setup and CPAN co
 
 ## Need help?
 
-* Ask by [raising an issue](issues/new). Don't worry if its a "bug" or not, or if its "important" or not.
+* Ask by [raising an issue](issues/new). Don't worry if its a "bug" or not, or if its "important" or not. The issue tracker is how we communicate.
 * Ask [@perl5i on Twitter](https://twitter.com/perl5i).
 
 ## Want to help?
