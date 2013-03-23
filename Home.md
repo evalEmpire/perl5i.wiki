@@ -12,6 +12,7 @@ Installing Perl modules can be a pain.  Need help getting perl setup and CPAN co
 ## Want to help?
 
 * Here's [some things to do right now](issues?labels=yes+do+it), here's [the easier ones](issues?labels=yes+do+it%2Ceasy) and here are [ones that involve no coding](issues?labels=docs)!
+* You can help by [rewriting an entry from the perlfaq to use perl5i](issues/206).
 * Instructions if you're [new To Perl development](wiki/New-to-Perl-Development)
 * Want to make a small fix?  [Browse to the file](https://github.com/schwern/perl5i) and use the edit button. No git knowledge required!
 * Want to make a release?  Anyone can do it, seriously!  Follow our [release instructions](wiki/How-To-Make-A-Release).
