@@ -1,6 +1,6 @@
 Unix includes things like Linux, Mac OS X, Ubuntu, BSD, Fedora, Redhat, etc...
 
-Basically, if its not Windows, its Unix.
+Basically, if it's not Windows, it's Unix.
 
 The tool we rely on to install Perl in your home directory and configure everything is [perlbrew](http://perlbrew.pl/).  Everything that happens here is happening in your home directory.
 
