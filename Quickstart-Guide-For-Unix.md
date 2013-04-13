@@ -11,8 +11,7 @@ Run these commands to install perlbrew, cpanm and perl5i.
     curl -kL http://install.perlbrew.pl | bash
     source ~/perl5/perlbrew/etc/bashrc
     echo 'source ~/perl5/perlbrew/etc/bashrc' >> ~/.bash_profile
-    perlbrew install perl-5.16.3
-    perlbrew switch perl-5.16.3
+    perlbrew install --switch stable
     perlbrew install-cpanm
     cpanm perl5i
     perl -e 'use perl5i::2; say "Hello perl5i!"'
