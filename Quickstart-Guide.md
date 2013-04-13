@@ -7,6 +7,17 @@ There's four problems to be solved.
 3. Configure Perl to find modules in your home directory.
 4. Install perl5i.
 
+If you need a code editor, and don't already have a favorite, we recommend...
+* For most operating systems...
+  * [Komodo](http://www.activestate.com/komodo-ide)
+  * [Padre](http://padre.perlide.org/)
+* OS X users...
+  * [Aquamacs](http://aquamacs.org/)
+  * [Textmate](http://macromates.com/)
+  * [Textwranger](http://www.barebones.com/products/textwrangler/)
+* Windows users..
+  * [Notepad++](http://notepad-plus-plus.org/)
+
 Fortunately, there are tools to make this a short process.
 
 The tools and process are different for Windows and Unix.
