@@ -20,3 +20,7 @@ Installing Perl modules can be a pain.  Need help getting perl setup and CPAN co
 * Our [recommended way of using git](wiki/Recommended-Git-Workflow).
 * Our [coding standards](wiki/Coding-Standards).
 * Our [project goals](wiki/Goals).
+
+## Status
+
+* [Continuous Integration Test Server](https://travis-ci.org/schwern/perl5i)
