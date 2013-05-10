@@ -24,7 +24,19 @@ OS X does not come with make and a C compiler, you'll have to download either [X
 
 # tl;dr version
 
-Run these commands to install perlbrew, cpanm and perl5i.
+## Already have Perl?
+
+This will configure your CPAN shells to install into your home directory (so you don't need root), install cpanm (a friendlier CPAN client), and install perl5i.
+
+    curl -L https://raw.github.com/schwern/perl5i/master/local-lib-rc > ~/.locallibrc
+    echo 'source ~/.locallibrc' >> ~/.bashrc
+    source ~/.locallibrc
+    curl -L http://cpanmin.us | perl - App::cpanminus
+    cpanm perl5i
+
+## Need Perl?
+
+This will install a new Perl in your home directory (so you don't need root), install cpanm, and install perl5i.
 
     curl -kL http://install.perlbrew.pl | bash
     source ~/perl5/perlbrew/etc/bashrc
