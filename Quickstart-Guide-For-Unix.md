@@ -16,7 +16,7 @@ OS X does not come with make and a C compiler, you'll have to download either [X
 
 ## Ubuntu & Debian
 
-`sudo apt-get install build-essential`.
+`sudo apt-get install build-essential`
 
 ## Fedora & Redhat
 
