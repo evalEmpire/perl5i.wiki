@@ -4,6 +4,24 @@ Basically, if it's not Windows, it's Unix.
 
 The tool we rely on to install Perl in your home directory and configure everything is [perlbrew](http://perlbrew.pl/).  Everything that happens here is happening in your home directory.
 
+# Build tools
+
+While most Perl modules are written in Perl, a lot use C and need a C compiler.  And most need a utility called "make".  Many Unixes come with all that already installed.  You can check with `make -v` and `gcc -v`.
+
+Here's how to get the C build tools and make on common Unixes.
+
+## OS X
+
+OS X does not come with make and a C compiler, you'll have to download either [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) from the App store or you can get the much smaller "Command Line Tools" from [Downloads for Apple Developers](https://developer.apple.com/downloads).
+
+## Ubuntu & Debian
+
+`sudo apt-get install build-essential`.
+
+## Fedora & Redhat
+
+`sudo yum groupinstall "Development tools"`
+
 # tl;dr version
 
 Run these commands to install perlbrew, cpanm and perl5i.
