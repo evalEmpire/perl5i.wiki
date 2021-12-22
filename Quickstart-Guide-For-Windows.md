@@ -1,8 +1,8 @@
-The tool we recommend to install Perl on Windows and configure everything is [Strawberry Perl](http://strawberryperl.com/).  Its a distribution of Perl for Windows along with all the things you need to install CPAN modules like `make` and a C compiler.
+The tool we recommend to install Perl on Windows and configure everything is [Strawberry Perl](https://linkify.me/pwKA3TJ).  Its a distribution of Perl for Windows along with all the things you need to install CPAN modules like `make` and a C compiler.
 
 ## Install Strawberry Perl
 
-Go to http://strawberryperl.com/ and follow their directions for downloading and installing a stable version of Perl.  It installs like a normal Windows program.
+Go to [http://strawberryperl.com/](https://linkify.me/pwKA3TJ) and follow their directions for downloading and installing a stable version of Perl.  It installs like a normal Windows program.
 
 ## Open the CPAN shell
 
